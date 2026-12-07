@@ -13,7 +13,7 @@ public class CountElementsGreaterThanPreviousAverage {
         long prevSum = responseTimes.isEmpty() ? 0 : responseTimes.get(0);
 
         for(int i=1; i<responseTimes.size(); i++){
-            if(prevSum < responseTimes.get(i) * i) {
+            if(prevSum < (long) responseTimes.get(i) * i) {
                 count++;
             }
 
