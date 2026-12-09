@@ -4,6 +4,7 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
 
+// https://www.hackerrank.com/contests/software-engineer-prep-kit/challenges/check-palindrome-filter-non-letters/problem?isFullScreen=true
 public class CheckPalindromeFilteringNonLetters {
     static boolean isLetter(char c) {
         return c >= 'a' && c <= 'z' ||  c >= 'A' && c <= 'Z';
