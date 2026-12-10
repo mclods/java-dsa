@@ -31,7 +31,7 @@ public class TargetIndexSearch {
 
         int n = Integer.parseInt(br.readLine());
 
-        List<Integer> nums = new ArrayList<>();
+        List<Integer> nums = new ArrayList<>(n);
         for(int i = 0; i < n; i++) {
             nums.add(Integer.parseInt(br.readLine()));
         }
