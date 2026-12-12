@@ -9,26 +9,28 @@ import java.util.List;
 // https://www.hackerrank.com/contests/software-engineer-prep-kit/challenges/find-smallest-missing-positive-integer/problem?isFullScreen=true
 public class SmallestMissingPositiveInteger {
     public static int findSmallestMissingPositive(List<Integer> orderNumbers) {
-        int left = Integer.MAX_VALUE, right = Integer.MAX_VALUE;
+        int currIndex =0;
+        while(currIndex < orderNumbers.size()) {
+            int curr =  orderNumbers.get(currIndex), expectedIndex = curr-1;
 
-        for(int i :  orderNumbers) {
-            if(i <= 0) {
-                continue;
-            }
-
-            int iLeft = i - 1, iRight = i + 1;
-            if(i == left) {
-                left = iLeft;
-            } else if(i == right) {
-                right = iRight;
+            if(currIndex == expectedIndex || expectedIndex < 0 || expectedIndex >= orderNumbers.size()) {
+                currIndex++;
             } else {
-                left = Math.min(left, iLeft);
-                right = Math.min(right, iRight);
+                orderNumbers.set(currIndex, orderNumbers.get(expectedIndex));
+                orderNumbers.set(expectedIndex, curr);
             }
         }
 
-        int res = left == 0 ? right : Math.min(left, 1);
-        return res == Integer.MAX_VALUE ? 1 : res;
+        int minMissingNum = 1;
+        for(int i : orderNumbers) {
+            if(i == minMissingNum) {
+                minMissingNum++;
+            } else {
+                break;
+            }
+        }
+
+        return minMissingNum;
     }
 
     public static void run() throws IOException {
