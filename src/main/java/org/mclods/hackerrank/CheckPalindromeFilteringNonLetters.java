@@ -33,7 +33,7 @@ public class CheckPalindromeFilteringNonLetters {
         return result;
     }
 
-    public static void run () throws IOException {
+    public static void solution() throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
         String code = br.readLine();

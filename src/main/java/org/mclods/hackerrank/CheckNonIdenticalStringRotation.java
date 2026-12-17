@@ -15,7 +15,7 @@ public class CheckNonIdenticalStringRotation {
         return s3.contains(s1);
     }
 
-    public static void run() throws IOException {
+    public static void solution() throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
         String s1 = br.readLine();
