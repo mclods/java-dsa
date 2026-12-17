@@ -73,7 +73,7 @@ public class RemoveKthNodeFromEnd {
         return head;
     }
 
-    public static void run() throws IOException {
+    public static void solution() throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
         int n = Integer.parseInt(br.readLine());

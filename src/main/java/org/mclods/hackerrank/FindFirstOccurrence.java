@@ -27,7 +27,7 @@ public class FindFirstOccurrence {
         return firstIndex(nums, target, -1, 0, nums.size()-1);
     }
 
-    public static void run() throws IOException {
+    public static void solution() throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 
         int n = Integer.parseInt(br.readLine());
